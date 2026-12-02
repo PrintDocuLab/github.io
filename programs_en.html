@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pliki do pobrania</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 15px;
+    font-family: Arial, sans-serif;
+	font-size: 16px;
+    background-color: #212121;
+    color: #eeeeee;
+}
+
+.container {
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    color: #ffffff;
+}
+
+.wiekszy-tekst {
+  font-size: calc(1em + 5px);
+}
+
+.download-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 18px;
+    margin-bottom: 18px;
+    background-color: #2c2c2c;
+    border-radius: 10px;
+}
+
+.download-item img {
+    width: 190px;
+    height: auto;
+    max-height: 250px;
+    object-fit: contain;
+    border-radius: 7px;
+    flex-shrink: 0;
+}
+
+.download-content {
+    flex: 1;
+}
+
+.download-content p {
+    margin: 0 0 16px;
+    font-size: 19px;
+	text-align: left;
+    line-height: 1.6;
+    color: #d1d1d1;
+}
+
+.download-btn {
+    display: inline-block;
+    padding: 9px 20px;
+    background-color: #3b82f6;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+
+.download-btn:hover {
+    background-color: #2563eb;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    margin: 0;
+}
+
+.languages {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.languages a {
+    color: #aaaaaa;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.languages a:hover {
+    color: #ffffff;
+}
+
+.languages a.active {
+    color: #3b82f6;
+    border-bottom: 2px solid #3b82f6;
+    padding-bottom: 4px;
+}
+
+/* Wersja mobilna */
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+	
+	h2 {
+        font-size: 22px;
+    }
+
+    .download-item {
+        flex-direction: column;
+        gap: 12px;
+        padding: 14px;
+    }
+
+    .download-item img {
+        width: 100%;
+        height: 180px;
+    }
+
+    .download-content p {
+        font-size: 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+    <h1>Download files</h1>
+
+    <div class="languages">
+        <a href="programy.html">PL</a>
+        <a href="programs-en.html" class="active">EN</a>
+    </div>
+</div>
+
+    <!-- BLOK 1 -->
+    <div class="download-item">
+        <img src="image/pdfinspektor.png" alt="Zdjęcie 1">
+        <div class="download-content">
+            <p>
+                <span class="wiekszy-tekst"><b>PrintPDF Inspector Software</b></span><br/>
+				Verifies the correctness of PDF files intended for printing. It checks resolution, color model, TAC ink coverage limits for coated and newsprint papers, the presence of text that is too small and lines that are too thin, white elements with the overprint attribute enabled, and PANTONE spot colors.
+<br/><br/>
+It generates a text report and creates PDF files with the above-mentioned elements that do not meet printing requirements highlighted.<br/>(Simple Polish-language interface)
+            </p>
+            <a href="https://github.com/PrintDocuLab/moje-narzedzia/releases/download/v1.0/PrintPDF_Inspector.zip" class="download-btn" download>Download</a>
+			<a href="https://github.com/PrintDocuLab/moje-narzedzia/releases/download/v1.0/PrintPDF_Inspector_zrodla_licencje.zip" class="download-btn" download>Download – Source Code and Licenses</a>
+        </div>
+    </div>
+
+    
+    <!-- BLOK 3 -->
+    <div class="download-item">
+        <img src="image/separator.png" alt="Zdjęcie 3">
+        <div class="download-content">
+            <p>
+                <span class="wiekszy-tekst"><b>PDF Separator Software</b></span><br/>
+                Generates a preview of color separations from composite PDF files. Supports CMYK colors, PANTONE spot colors, and overprint.<br/>(Simple Polish-language interface)
+            </p>
+            <a href="https://github.com/PrintDocuLab/moje-narzedzia/releases/download/v1.0/SeparatorPDF.zip" class="download-btn" download>Download</a>
+			<a href="https://github.com/PrintDocuLab/moje-narzedzia/releases/download/v1.0/separatorPDF__zrodla_licencje.zip" class="download-btn" download>Download – Source Code and Licenses</a>
+        </div>
+    </div>
+  
+<!-- BLOK 6 -->
+    <div class="download-item">
+        <img src="image/tospot.png" alt="Zdjęcie 6">
+        <div class="download-content">
+            <p>
+                <span class="wiekszy-tekst"><b>bitmap2spotpdf</b></span><br/>
+                Converts RGB, CMYK, and Grayscale images into PDF files, simultaneously applying a single color defined in the PDF as /Separation /PANTONE.<br/>(Simple Polish-language interface)			
+            </p>
+            <a href="https://github.com/PrintDocuLab/moje-narzedzia/releases/download/v1.0/bitmap2spotpdf.zip" class="download-btn" download>Download</a>
+        </div>
+    </div>
+	
+	<!-- BLOK 7 -->
+    <div class="download-item">
+        <img src="image/gstools.png" alt="Zdjęcie 7">
+        <div class="download-content">
+            <p>
+                <span class="wiekszy-tekst"><b>GS Tools</b></span><br/>
+                
+A convenient tile-based interface for processing PDF files using the free Ghostscript software (for Windows).
+<br/>
+Instead of having to remember command-line syntax, simply select the desired function with a single click from a clear, easy-to-use tile-based interface. A total of 24 file-processing operations are available.
+<br/><br/>
+Printing and DTP: conversion to PDF/X-4 (ISOcoated v2 300), converting fonts to outlines, RGB to CMYK conversion (with Pantone preservation), CMYK rasterization, and PDF-to-Duotone conversion.
+<br/><br/>
+Color separations and images: generating printing plate separations (tiffsep), exporting to multi-channel PSD with spot colors, composite CMYK TIFF (LZW), PNG at 300 DPI, and JPG.
+<br/><br/>
+Inspection and editing: ink coverage report (inkcov – not TIL!), bleed size detection (TrimBox/MediaBox), adding bleed, PDF compression and merging, ICC profile verification, DPI, Spot Color, and PDF/X checks.
+<br/><br/>
+Full flexibility: no installation required, safe processing of file copies, and easy addition of custom tools using .bat files.
+<br/><br/>
+Note: This program is an independent front-end and requires the free Ghostscript (64-bit) package to be installed by the user.<br/>(Simple Polish-language interface)
+				</p>
+            <a href="https://github.com/PrintDocuLab/moje-narzedzia/releases/download/v1.0/GS_Tools.zip" class="download-btn" download>Download</a>
+        </div>
+    </div>
+	FIRST-TIME STARTUP TIP:
+<p>
+Since these are custom-developed programs without a paid Microsoft certificate, Windows may display the message "Windows protected your PC".
+
+To run the program, click "More info" and then "Run anyway".</br>The programs were developed using a hybrid approach, with AI assistance throughout the vibe coding process. </p>
+</div>
+<footer style="margin-top: 40px; padding-top: 16px; border-top: 1px solid #333; font-size: 12px; color: #888; text-align: center;">
+  <p>
+    &copy; 2026 PrintDocuLab. The software is provided free of charge (including under the GNU AGPL v3.0 license). Source code, full license texts, and legal notices for third-party components are included in the .zip packages and available in the <a href="https://github.com/PrintDocuLab/moje-narzedzia/releases" target="_blank" rel="noopener" style="color: #aaa; text-decoration: underline;">GitHub Releases repository.</a>.
+  </p>
+  <p>
+    The programs are provided on an "AS IS" basis, without any warranties. Always verify the generated PDF files for correctness before sending them to print.
+  </p>
+</footer>
+
+
+</body>
+</html>
