@@ -80,6 +80,40 @@ h1 {
 .download-btn:hover {
     background-color: #2563eb;
 }
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    margin: 0;
+}
+
+.languages {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.languages a {
+    color: #aaaaaa;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.languages a:hover {
+    color: #ffffff;
+}
+
+.languages a.active {
+    color: #3b82f6;
+    border-bottom: 2px solid #3b82f6;
+    padding-bottom: 4px;
+}
 
 /* Wersja mobilna */
 @media (max-width: 600px) {
@@ -117,7 +151,14 @@ h1 {
 
 <div class="container">
 
+<div class="header">
     <h1>Pliki do pobrania</h1>
+
+    <div class="languages">
+        <a href="programy.html" class="active">PL</a>
+        <a href="programs_en.html">EN</a>
+    </div>
+</div>
 
     <!-- BLOK 1 -->
     <div class="download-item">
@@ -242,7 +283,7 @@ jak w po­zo­sta­łych ele­men­tach.
                 Wy­god­ny pa­nel ka­fel­ko­wy do prze­twa­rza­nia pli­ków PDF za po­mo­cą dar­mo­we­go Ghostscripta (dla Win­dows).<br/><br/>
 Za­miast pa­mię­tać skład­nię wier­sza po­le­ceń, wy­bie­rasz funk­cję jed­nym klik­nię­ciem z przej­rzy­ste­go pa­ne­lu ka­fel­ków. Ła­cznie 24 ope­ra­cje na pli­kach.
 <br/><br/>
-<b>Poligrafia i DTP:</b> kon­wer­sja do PDF/X-4 (ISOcoated v2 300), za­mia­na fon­tów na krzy­we, kon­wer­sja RGB na CMYK (z ochro­ną Pantone), ra­ste­ry­za­cja CMYK, za­mia­na pdf na Du­oto­ne.
+<b>Poligrafia i DTP:</b> kon­wer­sja do PDF/X-4 (ISOcoated v2 300), za­mia­na fon­tów na krzy­we, kon­wer­sja RGB na CMYK (z ochro­ną Pantone), ra­ste­ry­za­cja CMYK, za­mia­na pdf na Du­to­ne.
 <br/><br/>
 <b>Separacje i obrazy:</b> ge­ne­ro­wa­nie se­pa­ra­cji płyt (tiffsep), eks­port do wielo­ka­na­ło­we­go PSD ze spo­tami, kom­po­zy­to­wy TIFF CMYK (LZW), PNG 300 DPI oraz JPG.
 <br/><br/>
